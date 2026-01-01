@@ -1,0 +1,57 @@
+body {
+    background-color: #f0f8ff;
+    text-align: center; /* 全部真ん中に寄せる */
+    font-family: sans-serif;
+    padding-top: 50px;
+}
+
+#result {
+    font-size: 24px; /* 最初から読みやすいサイズにしておく */
+    font-weight: bold;
+    color: #333;
+    margin: 30px auto; /* 中央寄せ */
+    
+    /* ▼▼▼ 長い文章でも枠が広がるように変更 ▼▼▼ */
+    height: auto;       /* 高さを自動調整にする */
+    min-height: 100px;  /* 最低でも100pxは確保する */
+    padding: 20px;      /* 文字の周りに余白を作る */
+    width: 80%;         /* 横幅を画面の8割くらいにする */
+    word-wrap: break-word; /* 長すぎる文字は折り返す */
+}
+
+button {
+    /* ▼ 形とサイズ */
+    width: 160px;            /* 横幅 */
+    height: 200px;           /* 縦幅（ここを大きくして縦長にする） */
+    border-radius: 50%;      /* これで楕円になります */
+    
+    /* ▼ 色の設定（ここがドーナツのポイント！） */
+    background-color: #808080;  /* 【内側】灰色 */
+    border: 30px solid white;   /* 【外側】白くて太い枠線 */
+    
+    /* ▼ 影をつけて白枠を目立たせる */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    
+    /* ▼ 文字の設定 */
+    color: white;            /* 文字色 */
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    
+    /* 縦書きにするならこれを入れる（横書きなら消してOK） */
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+    
+    /* ボタンの位置調整（もしズレるなら） */
+    margin: 20px auto;
+    display: block; /* センター寄せ用 */
+}
+
+button:hover {
+    /* マウスを乗せたとき、内側の色を少し明るくする */
+    background-color: #a9a9a9; 
+}
+
+button:hover {
+    background-color: #005f73; /* マウスを乗せたときの色 */
+}
